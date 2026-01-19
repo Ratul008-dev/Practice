@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #0000;
+    min-height: 100vh;
+}
+
+.container {
+    width: 80%;
+    padding: 20px;
+
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+    color: #000;
+    font-weight: 600;
+    margin-left: 200px;
+
+}
+
+.auth-buttons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.auth-buttons button {
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    background-color: #000000;
+    color: white;
+    border-radius: 5px;
+}
+
+.auth-buttons button:hover {
+    background-color: #cc8400;
+}
+
+.todo-container {
+    margin: 50px;
+    margin-left: 130px;
+    margin-top: 100px;
+    padding: 20px 30px;
+    width: 100%;
+    height: 50vh;
+    text-align: center;
+    box-sizing: border-box;
+    overflow-y: auto;
+    
+}
+
+.todo-container {
+
+    text-align: center;
+    background-color: #acacac;
+}
+#todo-input {
+    width: 60%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    gap: 10px;
+    display: inline-block;
+
+}
+#add-btn {
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    background-color: #000000;
+    color: white;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+#add-btn:hover {
+    background-color: #cc8400;
+}
+#todo-list {
+    list-style-type: none;
+    margin-top: 20px;
+    padding: 0;
+    
+}
+#todo-list li {
+    background-color: #f4f4f4;
+    color: #000000;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: left;
+    
+}
+#todo-list li.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+#todo-list li button {
+    float: right;
+    background-color: #ff4d4d;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
